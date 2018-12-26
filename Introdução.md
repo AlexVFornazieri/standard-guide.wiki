@@ -6,7 +6,8 @@ Esse módulo salva o seu tempo (e de outras pessoas!) de duas formas:
 
 Zero configuração: Apesar de em alguns cassos configurações adicionais serem nescesárias, a proposta é não precisar relaizar muitos esforços para configura-los, apenas codificar, uma forma fácil de forçar consistência de estilo no seu projeto e captura erros de estilo antes de serem enviados em PR's. Salva um tempo precioso de code review eliminando vai-e-vem das versões entre os membros das equipes.
 
-As Regras
+## As Regras
+
 2 espaços – para identação
 
 Aspas simples para strings – exceto para evitar escapamentos
