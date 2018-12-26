@@ -8,15 +8,23 @@ Zero configuração: Apesar de em alguns cassos configurações adicionais serem
 
 As Regras
 2 espaços – para identação
+
 Aspas simples para strings – exceto para evitar escapamentos
+
 Sem variáveis não-utilizadas – resolve uma porrada de bugs!
+
 Sem ponto-e-vírgulas – Dá boa. Sério!
-Nunca comece uma linha com (, [, ou `
-Esse é o único problema em omitir ponto-e-vírgula – checado automaticamente pra você!
-Mais detalhes
+
+Nunca comece uma linha com (, [, ou ` (Esse é o único problema em omitir ponto-e-vírgula – checado automaticamente pra você!)
+
 Espaço após keywords if (condição) { ... }
+
 Espaço antes dos nomes das funções function nome (arg) { ... }
+
 Sempre use === ao invés de == – mas obj == null é permitido para checar se null || undefined.
+
 Sempre lide com o parâmetro err do node.
+
 Sempre prefixe globais de browser com window – exceto document e navigator, essas tudo bem.
+
 Previne o uso acidental de globais de browser mal-nomeadas como open, length, event, e name.
