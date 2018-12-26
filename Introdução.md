@@ -15,7 +15,7 @@ Sem variáveis não-utilizadas – resolve uma porrada de bugs!
 
 Sem ponto-e-vírgulas – Dá boa. Sério!
 
-Nunca comece uma linha com (, [, ou ` (Esse é o único problema em omitir ponto-e-vírgula – checado automaticamente pra você!)
+Nunca comece uma linha com `(, [,` ou ``` (Esse é o único problema em omitir ponto-e-vírgula – checado automaticamente pra você!)
 
 Espaço após keywords if (condição) { ... }
 
