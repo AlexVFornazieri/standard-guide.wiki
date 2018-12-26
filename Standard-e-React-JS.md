@@ -15,13 +15,13 @@ Você deve criar também um arquivo na raiz do projeto com nome de ".eslintrc" q
 }
 ```
 
-Como complemento, adicione uma configuração do Standard no seu package.json
+Como complemento, adicione uma configuração do Standard no seu "package.json"
 ```json
   "standard": {
     "parser": "babel-eslint"
   }
 ```
-Isso será util para evitar erros nas sintaxs ES6+ em alguns editores, como o VSCode.
+Parece repetitivo, eu sei, mas isso será util para evitar erros de lint ao escrever com sintaxes ES6+ em alguns editores, como o VSCode.
 
 ## `no-return-assign` behavior changed with arrow functions
 
